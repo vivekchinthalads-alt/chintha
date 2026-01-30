@@ -1,0 +1,6 @@
+1.path
+2.initalize
+3.add
+4.commit
+5.push
+6.status
